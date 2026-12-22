@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.fever.visual.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinMinecraftClient",
+    "MixinGameRenderer",
+    "MixinHeldItemRenderer",
+    "MixinInGameOverlayRenderer",
+    "MixinWorldRenderer"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
