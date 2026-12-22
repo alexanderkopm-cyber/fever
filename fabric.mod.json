@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "fever-visual",
+  "version": "${version}",
+  "name": "Fever Visual Client",
+  "description": "Neon-purple visual PvP mod",
+  "authors": ["Fever Team"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.fever.visual.FeverVisualClient"
+    ]
+  },
+  "mixins": [
+    "fever-visual.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
